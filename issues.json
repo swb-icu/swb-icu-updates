@@ -1,6 +1,15 @@
 {
   "issues": [
     {
+      "month": "December",
+      "year": "2026",
+      "newsletter_file": "december-2026.html",
+      "listen_file": "listen-december-2026.html",
+      "audio_file": "ICU_Update_December2026.m4a",
+      "pdf_file": "ICU_Update_A4_December2026.pdf",
+      "summary": "GenOMICC 150 participants &middot; ICS oseltamivir statement &middot; Network visit feedback &middot; Brain stem temperature rule and six safety messages"
+    },
+    {
       "month": "November",
       "year": "2026",
       "newsletter_file": "november-2026.html",
