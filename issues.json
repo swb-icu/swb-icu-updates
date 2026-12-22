@@ -1,6 +1,15 @@
 {
   "issues": [
     {
+      "month": "January",
+      "year": "2027",
+      "newsletter_file": "january-2027.html",
+      "listen_file": "listen-january-2027.html",
+      "audio_file": "ICU_Update_January2027.m4a",
+      "pdf_file": "ICU_Update_A4_January2027.pdf",
+      "summary": "154 recruited in 2026 &middot; What we saw this year &middot; Five key safety messages &middot; Christmas facts and funnies"
+    },
+    {
       "month": "December",
       "year": "2026",
       "newsletter_file": "december-2026.html",
